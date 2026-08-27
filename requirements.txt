@@ -1,0 +1,15 @@
+# Exact versions used for the published results (Python 3.12.3, Linux/WSL2).
+torch==2.12.1
+torchvision==0.27.1
+transformers==5.13.0
+accelerate==1.14.0
+numpy==2.4.6
+scipy==1.18.0
+pandas==3.0.3
+scikit-learn==1.9.0
+matplotlib==3.11.0
+pillow==12.3.0
+metadpy==0.1.2
+arviz==1.2.0
+problog==2.2.10
+clingo==5.8.0
